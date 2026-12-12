@@ -70,3 +70,6 @@ Before sending the code to your Arduino, make sure you have these two free tools
 - Need a Break?: Press the Pause Button to stop the game or buy new planes.
 
 Have fun building and playing your very own arcade game!
+
+🤝 Community Support & Feedback
+This is the first project I am uploading to this repository! As I continue to develop and share more work, I would love to hear from you. If you encounter any bugs, have questions, or spot areas for improvement, please reach out or let me know. I am eagerly waiting for your feedback and truly appreciate your support!
